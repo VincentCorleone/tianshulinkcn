@@ -1,10 +1,443 @@
-This is tianshulink.cn.
+<!DOCTYPE html>
+<html data-page-node-id="OfVj2syymJKvNO8l5qlbh3" lang="zh-CN">
+<head data-page-node-id="mKhGgqe2cNpelfmVQqbCjP">
+<script data-page-node-id="1GEeTnQkbZCcM5LoeydsSK" src="/page/page_comm/inject.js"></script>
+<meta data-page-node-id="qEtxd7fCWDVfdi2oO41vWv" charset="UTF-8">
+<meta data-page-node-id="XnI599eUJe71bj5uaIDLpB" content="width=device-width, initial-scale=1.0" name="viewport">
+<title data-page-node-id="ZkU6g3jhGNoqQAvUTap1Ln" data-pnid-children="zyA0ZGZLCl16e1hhj7PRnN">会展展商名录 — 天枢科技 | 全年20大展会优质展商资源</title>
+<meta data-page-node-id="QrZqQse9ELc7UWId2D6X4Z" content="全年20大展会优质展商名录，13000+核心展商数据，覆盖AI机器人、无人机、芯片、医疗、投资等科技赛道。加入会员，免费资源对接。" name="description">
+<style data-page-node-id="qE7qQ9LfbSWOVw2kHZKKRL" data-pnid-children="kOo6hMHxnvxPtUvUvRz9uv">
+  :root{
+    --bg:#FBFAF6;
+    --surface:#FFFFFF;
+    --ink:#17161A;
+    --ink-soft:#45424A;
+    --muted:#8B8792;
+    --line:#ECE8E2;
+    --accent:#5B57D6;
+    --accent-d:#433EC0;
+    --coral:#E86A4F;
+    --mint:#2FB79B;
+    --gold:#C9902B;
+    --shadow:0 22px 60px rgba(28,22,40,.08);
+    --radius:22px;
+    --max:1180px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","SF Pro Display","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .announce{background:var(--ink);color:#fff;text-align:center;font-size:12.5px;letter-spacing:.4px;padding:9px 16px}
+  .announce span{color:#B9B4FF}
+  header{position:sticky;top:0;z-index:100;transition:.35s}
+  header.scrolled{background:rgba(251,249,246,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .logo{display:flex;align-items:center;gap:11px;font-weight:750;font-size:19px;letter-spacing:-.5px}
+  .logo .mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,var(--accent),#8E7BFF);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;box-shadow:0 6px 16px rgba(91,87,214,.35)}
+  .nav-links{display:flex;gap:34px;align-items:center}
+  .nav-links a{font-size:14px;color:var(--ink-soft);transition:.2s}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-cta{padding:11px 22px!important;border-radius:100px;background:var(--ink);color:#fff!important;font-weight:600}
+  .nav-cta:hover{background:var(--accent);color:#fff!important}
+  .menu-btn{display:none;background:none;border:0;font-size:26px;cursor:pointer;color:var(--ink)}
+  .hero{padding:84px 0 56px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center;min-height:520px}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:2.2px;color:var(--accent);text-transform:uppercase;margin-bottom:24px}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 5px rgba(232,106,79,.13)}
+  .hero h1{font-size:clamp(44px,6.4vw,80px);line-height:1.08;font-weight:820;letter-spacing:-.055em}
+  .hero h1 .serif{font-family:Georgia,"Times New Roman","Songti SC",serif;font-style:italic;font-weight:500;letter-spacing:-.02em;color:var(--accent)}
+  .hero p.lead{font-size:18px;color:var(--ink-soft);max-width:530px;margin:26px 0 34px;line-height:1.8}
+  .hero-btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:100px;font-weight:650;font-size:15px;transition:.3s;cursor:pointer;border:0}
+  .btn-primary{background:linear-gradient(135deg,var(--accent),#7C6BFF);color:#fff;box-shadow:0 12px 30px rgba(91,87,214,.3)}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(91,87,214,.42)}
+  .btn-quiet{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+  .btn-quiet:hover{border-color:var(--accent);color:var(--accent)}
+  .btn .arr{transition:.3s}
+  .btn:hover .arr{transform:translateX(4px)}
+  .art{position:relative;height:480px;display:flex;align-items:center;justify-content:center}
+  .glow{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#C9C2FF,transparent 62%);filter:blur(6px);animation:float 9s ease-in-out infinite}
+  .glow2{position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 60% 40%,#FFD9CF,transparent 60%);filter:blur(8px);right:-10px;bottom:-10px;animation:float 11s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-22px)}}
+  .float-card{position:absolute;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border:1px solid #fff;border-radius:16px;box-shadow:var(--shadow);padding:16px 20px;z-index:3}
+  .fc-1{top:48px;right:2px;animation:float 7s ease-in-out infinite}
+  .fc-2{bottom:64px;left:0;animation:float 8s ease-in-out infinite reverse}
+  .fc-big{font-size:28px;font-weight:800;letter-spacing:-.03em;color:var(--accent);line-height:1}
+  .fc-t{font-size:13px;font-weight:700;margin-top:4px}
+  .fc-s{font-size:11.5px;color:var(--muted)}
+  .orbit{position:relative;width:270px;height:270px;border-radius:50%;border:1px dashed rgba(91,87,214,.28);z-index:2;display:flex;align-items:center;justify-content:center}
+  .orbit:after{content:"";position:absolute;inset:36px;border-radius:50%;border:1px dashed rgba(232,106,79,.25)}
+  .core{width:114px;height:114px;border-radius:50%;background:linear-gradient(140deg,var(--accent),#9B8CFF);box-shadow:0 18px 50px rgba(91,87,214,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;z-index:3;animation:float 9s ease-in-out infinite}
+  .core b{font-size:30px;font-weight:800;line-height:1}
+  .core span{font-size:11px;opacity:.85;margin-top:4px}
+  .node{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 6px rgba(232,106,79,.15)}
+  .n1{top:-7px;left:calc(50% - 7px)}
+  .n2{bottom:22px;left:14px;background:var(--mint);box-shadow:0 0 0 6px rgba(47,183,155,.15)}
+  .n3{bottom:22px;right:14px;background:var(--accent);box-shadow:0 0 0 6px rgba(91,87,214,.15)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 22px;text-align:center}
+  .stat b{font-size:34px;font-weight:820;letter-spacing:-.04em;color:var(--accent);line-height:1.1;display:block}
+  .stat:nth-child(2) b{color:var(--coral)}
+  .stat:nth-child(3) b{color:var(--mint)}
+  .stat:nth-child(4) b{color:var(--gold)}
+  .stat span{font-size:13px;color:var(--ink-soft);margin-top:6px;display:block}
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
+  .strip .wrap{display:flex;align-items:center;justify-content:center;gap:44px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
+  .strip .label{font-size:12px;color:var(--muted);letter-spacing:1px}
+  .strip .item{font-size:14.5px;font-weight:700;color:#9E99A8;letter-spacing:.3px}
+  section{padding:110px 0}
+  .sec-head{max-width:660px;margin:0 auto 58px;text-align:center}
+  .sec-head h2{font-size:clamp(32px,4.6vw,52px);line-height:1.15;font-weight:800;letter-spacing:-.045em}
+  .sec-head h2 em{font-family:Georgia,"Songti SC",serif;font-style:italic;color:var(--accent);font-weight:500}
+  .sec-head p{color:var(--ink-soft);margin-top:18px;font-size:16.5px}
+  .services{background:var(--surface)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:36px 30px 34px;transition:.4s cubic-bezier(.2,.7,.2,1);position:relative;overflow:hidden}
+  .card:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),transparent);opacity:0;transition:.4s}
+  .card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:transparent}
+  .card:hover:before{opacity:1}
+  .card .num{position:absolute;top:26px;right:26px;font-size:12px;color:#CCC7D0;font-weight:700}
+  .card .ico{width:56px;height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;margin-bottom:26px;font-size:24px}
+  .card h3{font-size:20px;font-weight:750;letter-spacing:-.02em;margin-bottom:12px}
+  .card p{color:var(--ink-soft);font-size:14.5px;line-height:1.75}
+  .ci1 .ico{background:#EEECFF;color:var(--accent)}
+  .ci2 .ico{background:#FFEDE7;color:var(--coral)}
+  .ci3 .ico{background:#E4F6F1;color:var(--mint)}
+  .ci4 .ico{background:#FFF4E0;color:var(--gold)}
+  .ci5 .ico{background:#EEECFF;color:var(--accent)}
+  .ci6 .ico{background:#FFEDE7;color:var(--coral)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:center}
+  .about .eyebrow{margin-bottom:20px}
+  .about h2{font-size:clamp(32px,4.4vw,50px);line-height:1.15;font-weight:800;letter-spacing:-.045em;margin-bottom:24px}
+  .about p.txt{color:var(--ink-soft);font-size:16px;margin-bottom:18px;line-height:1.85}
+  .checks{list-style:none;margin-top:28px;display:grid;gap:15px}
+  .checks li{display:flex;gap:13px;align-items:flex-start;font-weight:600;font-size:15px}
+  .checks li span.mk{flex:none;width:23px;height:23px;border-radius:50%;background:#EEECFF;color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:13px;margin-top:1px}
+  .about-visual{background:linear-gradient(150deg,#242136,#141220);border-radius:28px;padding:44px;color:#fff;position:relative;overflow:hidden;min-height:420px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow)}
+  .about-visual:after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(139,123,255,.5),transparent 65%);right:-70px;top:-70px}
+  .about-visual h4{font-size:12px;letter-spacing:2.4px;color:#B9B4FF;margin-bottom:30px;position:relative;z-index:2}
+  .chips{display:flex;flex-wrap:wrap;gap:11px;position:relative;z-index:2}
+  .chip{padding:10px 17px;border-radius:100px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:14px;backdrop-filter:blur(6px)}
+  .events{background:var(--surface)}
+  .event-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .event{display:flex;align-items:center;gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px 22px;transition:.3s}
+  .event:hover{border-color:var(--accent);transform:translateX(4px)}
+  .event .idx{font-size:13px;font-weight:800;color:var(--accent);flex:none;width:30px}
+  .event .et{font-size:15.5px;font-weight:700;line-height:1.4}
+  .event .ec{font-size:12px;color:var(--muted);margin-top:3px}
+  .steps{background:var(--bg)}
+  .step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;position:relative}
+  .step{text-align:center;padding:0 18px;position:relative}
+  .step .bub{width:66px;height:66px;border-radius:50%;margin:0 auto 24px;background:var(--surface);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:var(--accent);position:relative;z-index:2;transition:.35s}
+  .step:hover .bub{background:var(--accent);color:#fff;transform:scale(1.07);box-shadow:0 12px 30px rgba(91,87,214,.32)}
+  .step h3{font-size:19px;font-weight:750;margin-bottom:9px}
+  .step p{color:var(--ink-soft);font-size:14.5px}
+  .step:not(:last-child):after{content:"";position:absolute;top:33px;left:calc(50% + 40px);right:calc(-50% + 40px);border-top:1.5px dashed #DCD7E2}
+  .member{background:var(--surface)}
+  .member-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .mcard{border:1px solid var(--line);border-radius:20px;padding:32px 28px;background:var(--bg);transition:.35s}
+  .mcard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .mcard .mk{width:48px;height:48px;border-radius:13px;background:#EEECFF;color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:20px}
+  .mcard h3{font-size:19px;font-weight:750;margin-bottom:10px}
+  .mcard p{color:var(--ink-soft);font-size:14.5px}
+  .cta{padding:40px 0 100px}
+  .cta-card{background:linear-gradient(135deg,#5B57D6,#8A6BE8);border-radius:32px;padding:76px 40px;text-align:center;color:#fff;position:relative;overflow:hidden;box-shadow:0 26px 70px rgba(91,87,214,.32)}
+  .cta-card:before,.cta-card:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
+  .cta-card:before{width:420px;height:420px;left:-120px;top:-160px}
+  .cta-card:after{width:320px;height:320px;right:-90px;bottom:-140px}
+  .cta-card h2{font-size:clamp(30px,4.6vw,50px);font-weight:800;letter-spacing:-.045em;line-height:1.15;position:relative;z-index:2}
+  .cta-card p{color:rgba(255,255,255,.85);max-width:560px;margin:18px auto 30px;font-size:16.5px;position:relative;z-index:2}
+  .cta-contact{position:relative;z-index:2;display:inline-flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:18px 30px;margin-bottom:28px}
+  .cta-contact div{font-size:15px}
+  .cta-contact b{opacity:.75;font-weight:500;margin-right:8px}
+  .btn-light{background:#fff;color:var(--accent-d);box-shadow:0 12px 30px rgba(0,0,0,.14)}
+  .btn-light:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.2)}
+  .cta-card .btn{position:relative;z-index:2}
+  footer{padding:70px 0 30px;border-top:1px solid var(--line)}
+  .foot-top{display:flex;justify-content:space-between;gap:50px;flex-wrap:wrap;padding-bottom:44px}
+  .foot-brand{max-width:340px}
+  .foot-brand .logo{margin-bottom:16px}
+  .foot-brand p{color:var(--muted);font-size:14px;line-height:1.8}
+  .foot-col h5{font-size:13px;letter-spacing:1px;margin-bottom:18px}
+  .foot-col a,.foot-col p{display:block;font-size:14px;color:var(--ink-soft);margin-bottom:10px;transition:.2s}
+  .foot-col a:hover{color:var(--accent)}
+  .foot-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted)}
+  @media(max-width:980px){
+    .hero-grid{grid-template-columns:1fr;gap:10px}
+    .art{height:360px;order:-1;margin-bottom:10px}
+    .grid,.member-grid{grid-template-columns:repeat(2,1fr)}
+    .about-grid{grid-template-columns:1fr;gap:44px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .nav-links{position:fixed;top:0;left:0;right:0;background:var(--bg);flex-direction:column;padding:90px 32px 36px;gap:24px;transform:translateY(-110%);transition:.35s;box-shadow:var(--shadow);align-items:flex-start}
+    .nav-links.open{transform:translateY(0)}
+    .menu-btn{display:block;z-index:101}
+    .step:not(:last-child):after{display:none}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 20px}
+    section{padding:80px 0}
+    .grid,.member-grid,.event-list{grid-template-columns:1fr}
+    .hero{padding:56px 0 40px}
+    .hero h1{font-size:42px}
+    .strip .wrap{gap:24px}
+    .cta-card{padding:56px 24px}
+    .stats{gap:12px}
+  }
+</style>
+</head>
+<body data-page-node-id="9BFyJLM8RfGusAJRORJlBE">
 
+<div data-page-node-id="vrsbePVycHMQB5OXfYTC2L" class="announce"><!--pnid:SrwLt9tzYHwAyiunK9sfc1-->全年20大展会优质展商名录 <span data-page-node-id="8qRaE8oUgjwh0aJ1n6L46G"><!--pnid:seAWubrGM8yIFDFdFp5z0L-->·</span><!--pnid:yGbgZeYUzu9do12pG1FfSC--> 13000+ 核心展商数据 · 加入会员免费资源对接</div>
 
+<header data-page-node-id="Mlnws67a27envWSmiuU2U4" id="hd">
+  <div data-page-node-id="4n0kd8rhh5Knb4GS8eLgah" class="wrap">
+    <nav data-page-node-id="X43dnM1DGsM2Uj7f5QH7FA">
+      <a data-page-node-id="zcgTR9KcXjwZDf3pITC5bZ" class="logo" href="#top"><span data-page-node-id="WP7e8OSgic6gcZdr1QWaYx" class="mark"><!--pnid:vZPUFyvWYrF531NgLjVAC4-->会展</span><!--pnid:UIk6lmA8ZVCPDgK1m5DCan-->会展展商名录 <span data-page-node-id="eJCTQ0EnIbI1RoSagwL50D" style="color:var(--muted); font-weight:500; font-size:13px"><!--pnid:YLB47xTGwuRd7IMpvrOEyi-->| 天枢科技</span></a>
+      <div data-page-node-id="63VFEc6WTfRnJKGACbXwav" class="nav-links" id="navLinks">
+        <a data-page-node-id="IuPuBNc1EWfKI7uw9FUbyk" href="#pain"><!--pnid:0ilfHCSOnfLRDivw1SC4jv-->为什么需要</a>
+        <a data-page-node-id="Pl2JQEZj9si0WIMDYFWRh8" href="#services"><!--pnid:gHHUIbYgotmSpLL6ehq2Zp-->名录价值</a>
+        <a data-page-node-id="Qp5FyTtLrWkjxVrzQO8CSM" href="#events"><!--pnid:crZrtHu0qkmxaFSI81vF0y-->覆盖展会</a>
+        <a data-page-node-id="GOQdSAPL8mcOxmI35hAttf" href="#member"><!--pnid:ArdXbnhT1hcuzi1sFLkpDF-->会员权益</a>
+        <a data-page-node-id="4vRfrHgqFERGBDVRYPcNuL" class="nav-cta" href="#contact"><!--pnid:KpCj69cOayogM3KorBw2ol-->领取名录</a>
+      </div>
+      <button data-page-node-id="DFQEH4jEkYFAjl2tYvWj0P" class="menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')"><!--pnid:q6o2Ymkl7lCyA2LTeCx8oD-->☰</button>
+    </nav>
+  </div>
+</header>
 
+<section data-page-node-id="UBIH8LXEQLiUwdRAb68zRS" class="hero" id="top">
+  <div data-page-node-id="rIL0tnegIyBwqNXxbQf9Cz" class="wrap">
+    <div data-page-node-id="5gUaHMZLN9qec90s4w5yKt" class="hero-grid">
+      <div data-page-node-id="exRoBL2M6SUOaObXQrnmwo" class="hero-copy">
+        <div data-page-node-id="PMc54cjGOvh12f7XFehuJk" class="eyebrow reveal"><span data-page-node-id="rCRP07JoNrnNl2972Wj3mE" class="dot"></span><!--pnid:ce6mwhUrlNsNBZ8hSuRInu-->2026 EXHIBITION RESOURCE BRIEF</div>
+        <h1 data-page-node-id="i4yomZw0G2L8SmoKqxTPCs" class="reveal"><!--pnid:pxD2DI4FvyQiZW1XA2DxRA-->全年20大展会<br data-page-node-id="a8UUA6b3tWO9dglK7lxPg8"><span data-page-node-id="3QAFm7O2bQQ5jC5nzEOzPS" class="serif"><!--pnid:Pctc6BkiYq8mpUz5mCewhN-->优质展商</span><!--pnid:q4ih6JdRVjSPELPrG2uw8n-->名录</h1>
+        <p data-page-node-id="kmdpv9kQaAkcTF4pb18MgY" class="lead reveal"><!--pnid:4g738tyGXN1BZeGQo0s9X1-->帮您省去逛展整理名片的时间。20+ 顶级展会、13000+ 核心展商数据，科技类全覆盖、全赛道资源，一套全收。</p>
+        <div data-page-node-id="86fwruZC29Uxsg65NSQUc5" class="hero-btns reveal">
+          <a data-page-node-id="EkZZNIkrF3T9HSs2qJ0LeE" class="btn btn-primary" href="#contact"><!--pnid:jB08aMPXvBOxxQxdb2pOYP-->领取名录 <span data-page-node-id="zfN8UHA6IOOedGRlJQmtmC" class="arr"><!--pnid:iN1x4ne9PZs3LFdBLYYiEA-->→</span></a>
+          <a data-page-node-id="rWpn7wAi9OtBwYmTv6XE6Q" class="btn btn-quiet" href="#services"><!--pnid:zhrrWmMyZ52eIIIKXq8eBv-->了解详情</a>
+        </div>
+      </div>
+      <div data-page-node-id="GLED8vOveJU281OEaQeTSw" class="art reveal">
+        <div data-page-node-id="MZIeC8gRoCKt5jzdTrrlTK" class="glow"></div>
+        <div data-page-node-id="J2f6j0yImilf6VR6x0DJuQ" class="glow2"></div>
+        <div data-page-node-id="ya5e15Fq3yq9759EiMgp0q" class="orbit">
+          <div data-page-node-id="hpyMMlO27sh4ALV4Xz3eNQ" class="core"><b data-page-node-id="z6g3GzKOVCMDNPekxE0p39"><!--pnid:CYx6UEDqf5t1Pxjw9bbhwC-->20+</b><span data-page-node-id="QK8mxRow4CPcPygdaVL6MK"><!--pnid:1bfqRZiUG7gj7k0yINwMUY-->顶级展会</span></div>
+          <span data-page-node-id="aJ1LZ1prpCgUkhHIjeECaL" class="node n1"></span>
+          <span data-page-node-id="9zHPAkfklieMQjToXkdLVS" class="node n2"></span>
+          <span data-page-node-id="uD8rkmXySu1IhEk1fxAa0a" class="node n3"></span>
+        </div>
+        <div data-page-node-id="C5NrJkk1xuoOvOdsSN2QSj" class="float-card fc-1">
+          <div data-page-node-id="yIp3ToOMLmNDk5oogOZIPY" class="fc-big"><!--pnid:CakqeHNCWJLp3Z26XxrrME-->13000+</div>
+          <div data-page-node-id="rTnoFdDTyKaK4fUkZERSqL" class="fc-t"><!--pnid:biTjNoYiRCLnxUQQ8p5806-->核心展商数据</div>
+          <div data-page-node-id="kmZVWAWvx2yZH4pw5InvlE" class="fc-s"><!--pnid:CbuyLLlO19bFKD2ZysrRRn-->一年免费更新</div>
+        </div>
+        <div data-page-node-id="OlLP1qDezTsxELTXVUpY4w" class="float-card fc-2">
+          <div data-page-node-id="RFGLwm4KpuKwAYFTjLTVOj" class="fc-big" style="color:var(--coral)"><!--pnid:DykhXC1w6fMLE1OAi3Yjub-->全赛道</div>
+          <div data-page-node-id="R9DI5Vu4e6fcRwnuDdSTY0" class="fc-t"><!--pnid:E6cDl5A7fuaL6FUmlcWrmG-->科技类全覆盖</div>
+          <div data-page-node-id="A0jxS56GTgFlNuwgIQPyC7" class="fc-s"><!--pnid:0gqGIAxbc0J1kl3tR4YT6v-->AI · 无人机 · 芯片 · 医疗</div>
+        </div>
+      </div>
+    </div>
+    <div data-page-node-id="565By1p6hSzeWfSxbC3OHz" class="stats reveal">
+      <div data-page-node-id="211DHIynDixS1B5yZb0syG" class="stat"><b data-page-node-id="j5CGrLoHKrFqdWXpmWjjnh"><!--pnid:68bIVXGKiv2OTu4CzoZSZt-->20+</b><span data-page-node-id="hiPH0zqlEj1Mue4nDBkPHS"><!--pnid:aYjcq7pl2SAasSfHPnGBSo-->全年顶级展会</span></div>
+      <div data-page-node-id="J4oviIIAVP4k8TzOgkwI6D" class="stat"><b data-page-node-id="pablfVd4hO5HeRcwa8v1NT"><!--pnid:zRjAbdRFs0ZACGigBqBfUY-->13000+</b><span data-page-node-id="nTXbC1vBQFme7mj8HnKQOO"><!--pnid:m7IVV4NhC41ee8AEuLq6iJ-->核心展商数据</span></div>
+      <div data-page-node-id="VJ168CXMfH3GbS4oPT7mRX" class="stat"><b data-page-node-id="rSdnp7Z0ZCC8yU5eAcQAlF"><!--pnid:sGMvqKTCFOlRfKJs3QiMK3-->全覆盖</b><span data-page-node-id="l5jxw7bpRInIeZI3cHCnUV"><!--pnid:jU59UVdoFl3pfbrhG7BCxu-->科技赛道资源</span></div>
+      <div data-page-node-id="myW2hWCTkWApcELBUGwqu5" class="stat"><b data-page-node-id="6StBYSjSVlbPneWRY5TlIJ"><!--pnid:brWxOpqQm2AMFYoo5ggyL0-->1年</b><span data-page-node-id="JcyAPCPVofBaBcEvlajCMt"><!--pnid:FmliNRRR6OMgOEoR0H6kaK-->免费更新服务</span></div>
+    </div>
+  </div>
+  <div data-page-node-id="RywqyZYEGhlEPFtpP9J6hJ" class="strip">
+    <div data-page-node-id="5jrqKxrVygfMuH2xIArSfE" class="wrap">
+      <span data-page-node-id="Cc04EhXajHsbOaNJjn3oFh" class="label"><!--pnid:hA7JE5haVF4V4Bd0eIN9q8-->覆盖领域</span>
+      <span data-page-node-id="Ar7btIahWfTnjJt3qudthW" class="item"><!--pnid:xGQ2l7TN0wD21N8mjx2iIY-->AI机器人</span>
+      <span data-page-node-id="bxu4RsMfXXd7VnwQajoeMQ" class="item"><!--pnid:oVUUtIN3vXktEtBDTX07YM-->无人机</span>
+      <span data-page-node-id="JnMlLW2whONeKRo2llzYkZ" class="item"><!--pnid:klQ0TSGANnrvBf52jxO4rD-->芯片半导体</span>
+      <span data-page-node-id="lT5yELM0eFFrMpGxFplNrK" class="item"><!--pnid:GPgEQYlmvXchdYzmLrEyW9-->医疗健康</span>
+      <span data-page-node-id="OC0gQIqkqFihww7w5FCIQ7" class="item"><!--pnid:bPbioRvU5NZphiqHVADxp6-->投资机构</span>
+      <span data-page-node-id="7C1PmQMUhxngWlz9URfJB2" class="item"><!--pnid:K18N0qJm9aX1XGPGp7UyCo-->新能源</span>
+      <span data-page-node-id="sFbEhEtAW9HC8s46pz9jGi" class="item"><!--pnid:npp3x403rZTTwe6Sn1um2S-->金融科技</span>
+    </div>
+  </div>
+</section>
 
+<section data-page-node-id="VxyMXHirhxst1GvaXXarZ1" id="pain">
+  <div data-page-node-id="Zf0Qgk4k0axdwNXaglf9mD" class="wrap">
+    <div data-page-node-id="XDqfnkaoNXO3c6LoegVfPs" class="sec-head reveal">
+      <div data-page-node-id="kMLELCf39E0Sj8ZZFzm12i" class="eyebrow" style="justify-content:center"><!--pnid:fmRAWGYwrBOQwib5Lskf6F-->PAIN POINTS</div>
+      <h2 data-page-node-id="D0zxLJ1VdN4WiVlaEYRHKs"><!--pnid:CdPB8KNIXPlVJZO6uNu4ED-->帮您省去<em data-page-node-id="9rtyxHJF5tdBhRyvW2nTgS"><!--pnid:a68eUqBE8WPGGBgODankQY-->逛展整理名片</em><!--pnid:qguvxF8ZVIS4IHqe5KLmrw-->的时间</h2>
+      <p data-page-node-id="M9BjkWeIxC7Qd7MzIHTDXr"><!--pnid:RGllltCHRIJQWCkszBMR3n-->展会上收集的上千张名片，整理、录入、分类、跟进——这些重复劳动，我们替你做完。</p>
+    </div>
+    <div data-page-node-id="OPDX2zsKokqebOGeIiCWrx" class="grid">
+      <div data-page-node-id="3bpspRZg6jliohWZkny9LF" class="card ci1 reveal"><span data-page-node-id="QD9f18vfnlnDtNjNBlufS4" class="num"><!--pnid:S6AHZKhawJ1uZa74glO8KX-->01</span><div data-page-node-id="9KXm33iMHoCoYQsqaGYRsG" class="ico"><!--pnid:R0Tji48LlfXRXKah3OwqwN-->▤</div><h3 data-page-node-id="kE1V2h7KxSe5xo4SgCkUfP"><!--pnid:eiBYJ6J8Di48fbdH8cowEg-->不用再逐张录入</h3><p data-page-node-id="AUOOLBtdUdJ3ah0Ee7b3bq"><!--pnid:NJLnVCqhH5TxVLZAYoDPVY-->名片信息已结构化整理，公司名称、联系人、职位、手机、邮箱一应俱全，拿来即用。</p></div>
+      <div data-page-node-id="LlJuVdC4zjoggPBBnPtyB5" class="card ci2 reveal"><span data-page-node-id="OWgt8hRNn0rwzNz2P6dcM4" class="num"><!--pnid:z4ygxd8Xx8Tmsf7bXMdSa1-->02</span><div data-page-node-id="lXui2oBOKJbq2bxp37rj7i" class="ico"><!--pnid:W4A4MuF4QtV8SlunU267Ig-->◎</div><h3 data-page-node-id="ipob9Ye6FdsL8YxgQV9f3X"><!--pnid:2T36TrMvHNgC93lgfgmpY6-->重点展会一套全收</h3><p data-page-node-id="Lzi0exuvmyl9mpkVKtpPKp"><!--pnid:lFwsCnfHu3UWRv3u3457Tw-->全年 20 大重点展会现场资源，一次收录，无需逐个展会奔波收集。</p></div>
+      <div data-page-node-id="19pZ2KOlVQrLYd7EtonkaH" class="card ci3 reveal"><span data-page-node-id="1jt0AuZNNUkg9v47N7iaNw" class="num"><!--pnid:JmUylUJkpC2KYgktfX3BWa-->03</span><div data-page-node-id="bNrafn6wJx9F85MKbfrTvC" class="ico"><!--pnid:2rFthqdH5Tj18jok2jAVc8-->✦</div><h3 data-page-node-id="b5rz6XsOTXTedWGnu65vFX"><!--pnid:OLOP9q0UvcomwRnbLT72p6-->按赛道精准筛选</h3><p data-page-node-id="A26C4bW7fYVfnd97N67fPO"><!--pnid:d2HgoMXTVryi5RzaxxombK-->覆盖 AI 机器人、无人机、芯片、医疗、投资等全赛道，快速定位目标客户。</p></div>
+    </div>
+  </div>
+</section>
 
+<section data-page-node-id="P7THziplAB9Z8Rr8zhs7Me" class="services" id="services">
+  <div data-page-node-id="onSEFDGxzBvZdgHCwOQTN5" class="wrap">
+    <div data-page-node-id="EtozWYMCoIo0OgdOOO2NLl" class="sec-head reveal">
+      <div data-page-node-id="GOsET6BelyrBgIUfFBOACB" class="eyebrow" style="justify-content:center"><!--pnid:xBO7Cy4w84bipBJIUMiPFu-->WHAT YOU GET</div>
+      <h2 data-page-node-id="Vrvpyq4gZ6WxinuLqYJSDm"><!--pnid:e5uNOMyccSqk8ClouFJs4q-->一套名录，<em data-page-node-id="OALXAzgPpDMWyx3bDErKl6"><!--pnid:oAFMwmjOI0fehHcCXkYyKW-->整套资源</em></h2>
+      <p data-page-node-id="ytqYiGQnQNtsLMLIUblAYQ"><!--pnid:LxicxeJ74siLotCGcpfb15-->从展会现场到资源对接，把有价值的信息沉淀成可用的客户网络。</p>
+    </div>
+    <div data-page-node-id="kkffcY40IoTld1QIj8LqX7" class="grid">
+      <div data-page-node-id="WZRJQaP6v06WUOrxqalNuI" class="card ci1 reveal"><span data-page-node-id="MxErTPcJ9D2Fqgjx15bWPI" class="num"><!--pnid:GloDxg2Gpbde7XPgYvb1Eg-->01</span><div data-page-node-id="0pgR4RYr84L2vp1oJPkq5Z" class="ico"><!--pnid:olyQESDdBN7CgZYR6Niy1Z-->▥</div><h3 data-page-node-id="JplsgpQUmXNFl2EqN5IZnS"><!--pnid:ymSQwc9HtdOElrS4le81Kl-->完整展商信息</h3><p data-page-node-id="ru3gaKxIfiO1dnen1xiQfV"><!--pnid:c95cNQeihZk88ZrmhuZpxV-->每家展商包含公司名称、联系人、职位、手机、邮箱、网址、地址、业务描述，字段齐全。</p></div>
+      <div data-page-node-id="peB2KhvuN0cWH3yfaVRq3V" class="card ci2 reveal"><span data-page-node-id="wBoMQ6BrcKCXwR0ssiL4n5" class="num"><!--pnid:TK0L3cDYfpacf0Vwpl348Y-->02</span><div data-page-node-id="v3EUFY2RcBgViOuJLOx7nZ" class="ico"><!--pnid:UZvMihozibx9A6dpQ4jePX-->◈</div><h3 data-page-node-id="WWCMLZX2qlbhXaSDhDRWnd"><!--pnid:gXtMVcimLlGp8xnGahkuLk-->科技类全覆盖</h3><p data-page-node-id="0EqQUNrr0CATQCuKV49XxA"><!--pnid:SDJIYsKJ9sjOt4nGgMbjY7-->AI 机器人、无人机、芯片、医疗、投资、新能源等热门赛道全覆盖，一册在手。</p></div>
+      <div data-page-node-id="McNi3gtHk5GM41I67n81DN" class="card ci3 reveal"><span data-page-node-id="9NrBtkAplfIGB0iQxFLFy2" class="num"><!--pnid:K48kmEhI2QDJDA1PiN2Gzc-->03</span><div data-page-node-id="eAmStvxXa4F3ycCzCYgNZU" class="ico"><!--pnid:hRFu1jErQvWHI7VdmjqlnC-->↻</div><h3 data-page-node-id="6A9fDPZN3PXIyv6meVAhYr"><!--pnid:q8Bl4gZouu0jqh9AHOmezM-->一年免费更新</h3><p data-page-node-id="PwoxNKYHjkCzWZEsQcsUTe"><!--pnid:cmKvdcRSKPvrqNMsCDP9ZO-->名录持续更新，一年内免费获取最新版，不错过任何新增展商与合作机会。</p></div>
+      <div data-page-node-id="Gwn2hPJW6XILnXDrxYGNSY" class="card ci4 reveal"><span data-page-node-id="RDEdcpDbtBYx5VFCvaAL0I" class="num"><!--pnid:QvioYLRa1ndNRhEQqAmXAb-->04</span><div data-page-node-id="afnovPejLn2t0pt13ZaLZx" class="ico"><!--pnid:mtxKHgR2sof7FOxFKxr7Lp-->✦</div><h3 data-page-node-id="o4AFVS00UM9Y9DoZh2bVfN"><!--pnid:BeNKHc1ln4NFtmTGwwFk1O-->免费资源对接</h3><p data-page-node-id="f54nQaDACmjVBTRSJdZXBg"><!--pnid:MZWTR7SLU0ILRLB8JJ6Ljx-->加入会员即可享受免费资源对接，让供需双方精准匹配、高效合作。</p></div>
+      <div data-page-node-id="la5AujUqCXfUOzkUiz5hPq" class="card ci5 reveal"><span data-page-node-id="lQ9RWwbdFVSiVt222OEmbI" class="num"><!--pnid:H7hfmhvNq1rU00ZoA4qzkt-->05</span><div data-page-node-id="DUPBu92a0lIGbsTLzvy9yF" class="ico"><!--pnid:5un7oj5HfEKnCUNwKFbPC5-->◉</div><h3 data-page-node-id="dCB608K1KscZGrm73tqqpV"><!--pnid:90nFCSREMqzm5cLhOKOqvr-->重点展会资源</h3><p data-page-node-id="Ue58D8ZAOWiW41qLmOccMV"><!--pnid:c8qSLOpE8vTWf1DKtgqabU-->涵盖世界人工智能大会、工博会、高交会、香港金融科技周等头部展会。</p></div>
+      <div data-page-node-id="ZLkbbgzDp6lCICpxgNN870" class="card ci6 reveal"><span data-page-node-id="B9531Omh8LwUvPGizoVpVU" class="num"><!--pnid:g1utsee8G1PAQal2w7xxbI-->06</span><div data-page-node-id="XdUNrZG5nHX5TJzagwMQkf" class="ico"><!--pnid:FfaLBQu8z9jm0qaWUP80ql-->✓</div><h3 data-page-node-id="usueInY3khMIKWXwU5K03W"><!--pnid:KJQIHVsDYJSUA6LiE2wVtz-->整理好的成品</h3><p data-page-node-id="5WP4HDFP2qOHpZdKEagxp2"><!--pnid:KPaNmLWbZnYKFaCPvcnWpk-->无需自己动手，整套整理好的展商名录，领取后直接使用。</p></div>
+    </div>
+  </div>
+</section>
 
+<section data-page-node-id="azoHa0u1Amh8aBx6XoDZzL" class="events" id="events">
+  <div data-page-node-id="nfqH2kwHwZLVSxD0Mvq5Rk" class="wrap">
+    <div data-page-node-id="jq4x7TqjStK3UKiiNO5HQn" class="sec-head reveal">
+      <div data-page-node-id="Hl95Ja6WZeGp7SqFln1o5t" class="eyebrow" style="justify-content:center"><!--pnid:04fUbQp0CVC1uWoUZl7jA9-->COVERED EVENTS</div>
+      <h2 data-page-node-id="t9EI8ZQag9WotGEnUvJ5Og"><!--pnid:xIKZxhP5JusMndzb53qA0E-->重点展会现场资源，<em data-page-node-id="4omLeCpyLuvsKULSulvxVV"><!--pnid:iooHS8xHcllekLXzpXjfru-->一套全收</em></h2>
+      <p data-page-node-id="cuSMUpemWNGukp4f46kAda"><!--pnid:BwH3cHSu4pU5N4RVCZSoFr-->精选全年 20 大优质展会，覆盖国内一线城市与香港地区。</p>
+    </div>
+    <div data-page-node-id="lBmQSaGAqo0vcAONS1ymML" class="event-list">
+      <div data-page-node-id="vprQ0LADZf306fzvDTPTcj" class="event reveal"><span data-page-node-id="ZR5vQslBEWd9l6ygIDSTZV" class="idx"><!--pnid:M5zZfxDRXywfqJfOrKLWnC-->01</span><div data-page-node-id="GXQSYlfWtPbGmbB0afbt0Q"><div data-page-node-id="jetykm6UpJclivXXk7i8Pd" class="et"><!--pnid:EzJPvEMGLOlFeKuwCOV3lf-->世界人工智能大会（WAIC）</div><div data-page-node-id="4mdagmbDBf835FE7h87rvU" class="ec"><!--pnid:Y08c02rtyUY2021rVBvURo-->上海 · AI 与智能产业</div></div></div>
+      <div data-page-node-id="fIG7JFCPfXrVOcBBCefSWT" class="event reveal"><span data-page-node-id="0x1AZxF4z4vhVqdEqExI3a" class="idx"><!--pnid:fZng3mvMW5YPjoHfgE1mny-->02</span><div data-page-node-id="JhJ0SzPCq9QM53OWZ4gZXV"><div data-page-node-id="wYaHM8VXypBSYfgOqOiiih" class="et"><!--pnid:FlSoYF8JlBEWzyECxie4fl-->中国国际工业博览会</div><div data-page-node-id="LrAtdk8UPA4hvhhFsK6DvF" class="ec"><!--pnid:DcCtkGxCchCiOfgF3xGqRz-->上海 · 工业制造</div></div></div>
+      <div data-page-node-id="ozsOXTHcC893fVjhxFkQil" class="event reveal"><span data-page-node-id="6vQl480iLaF886EpQ3mlt6" class="idx"><!--pnid:L7enAzdfbQTqnDPL07Sv9q-->03</span><div data-page-node-id="isK7W9J3Fek50DT8NC9kq3"><div data-page-node-id="h9O1pBwXSn3tPkHIDfvK94" class="et"><!--pnid:H63gadBMBljP2lb8obUeVM-->中国国际高新技术成果交易会</div><div data-page-node-id="rtLbFyp8xPeutj2NAMbwwR" class="ec"><!--pnid:949ljqqHJVdC9GeT5Gt8CV-->深圳 · 高新技术</div></div></div>
+      <div data-page-node-id="jpzButXFH7fVnrawHSjSLc" class="event reveal"><span data-page-node-id="woUcr4Gw8YeX3VlngS7lTa" class="idx"><!--pnid:oHS1WRrqPlaSvjZtDo4OHC-->04</span><div data-page-node-id="Xw41IsehRnL9zsYWNufGL3"><div data-page-node-id="zxuY9abNcE37f6lreuhgRb" class="et"><!--pnid:EvoAXxK7GpNgVk4xyNHYba-->香港金融科技周</div><div data-page-node-id="tPer6U05eQcu6hnX4OoOjx" class="ec"><!--pnid:z6FhOYuVaL4epgm2MLGeRV-->中国香港 · 金融科技</div></div></div>
+      <div data-page-node-id="haSw628wKEz1uX7zUDf1mZ" class="event reveal"><span data-page-node-id="RoDDLcjQMRXmEi87ROPiiK" class="idx"><!--pnid:nZHMgDOcRxS9GYvEbn58Fz-->05</span><div data-page-node-id="vZL0HJ3mTML2SHZYh9HaI3"><div data-page-node-id="uAU0d8VmJ2mAfKgC7WaQi8" class="et"><!--pnid:feEc5RGBu4Xzbdm1xf2CjS-->全球人工智能产业链展会</div><div data-page-node-id="aHTLj2nbUw3gIfUHegoeaD" class="ec"><!--pnid:qnFlcb4QWQ2UDFcIyV7kcj-->北京 · 人工智能</div></div></div>
+      <div data-page-node-id="rgq00RkfdkgC14ImecrN4m" class="event reveal"><span data-page-node-id="l7dMMYLH5u1d63QW8H2eal" class="idx"><!--pnid:gIMi54JQ6khbZlKHtVxqcX-->06</span><div data-page-node-id="18xzMFuzrm5cixK7mqNsIl"><div data-page-node-id="CdNl1PyZEP8lnLWnEBM1Dd" class="et"><!--pnid:RjcmZ1TxyxASBvvgmCOtCb-->国际机器人与自动化展</div><div data-page-node-id="Zb1zlCakBdqqNyKbgGeUOH" class="ec"><!--pnid:1GA1nHrnnO7U13enMyQJOv-->多地 · 机器人 / 具身智能</div></div></div>
+    </div>
+  </div>
+</section>
 
+<section data-page-node-id="Pvkq8KF72ahgZXmrQDAEg6" class="about" id="about">
+  <div data-page-node-id="dF5y00DVDktLbJZW4kZPUY" class="wrap">
+    <div data-page-node-id="ZlmspVHzMoxMNK6sc4k0rc" class="about-grid">
+      <div data-page-node-id="r9VqDzs4kP9DAutZhwfyRf" class="about-copy reveal">
+        <div data-page-node-id="Q9oqdn2qY7z9jolm8W3iEg" class="eyebrow"><!--pnid:5IwzeZArPBFlMo1y2doHsa-->FROM EXHIBITION TO DEAL</div>
+        <h2 data-page-node-id="uvX9zUTbigCkQCW3fUHfL4"><!--pnid:qaeOF5dM4YiMtW4uZEzMMD-->从展会现场<br data-page-node-id="qGECYbGAQ1gCF2pyrOB9wW"><!--pnid:sEIEfEugwIwdWQ4dCfgcj0-->到<em data-page-node-id="0NpQp5sxe9nHZ0Zhp5kUVy"><!--pnid:CUZWf1Co1haltKFO7z0XSj-->成交</em></h2>
+        <p data-page-node-id="CzaUtM0Gn1oZ01g7KpKDo8" class="txt"><!--pnid:cbIorVgqlEKQxtm56d3QEo-->深圳市天枢科技中介服务有限公司，专注会展资源的整理与对接。我们把分散在各大展会现场的名片与展商信息，系统化整理成可检索、可触达的高质量名录。</p>
+        <p data-page-node-id="26dlW3VZtzlgLCVu2fLu9k" class="txt"><!--pnid:BtGqhHXS3XR2y84IsBi0Li-->从逛展、收集、整理，到筛选、对接、成交——我们帮你把每一步都走得更高效。价值源于连接，让好产品找到好客户。</p>
+        <ul data-page-node-id="ZlWMJ2AEOslIcYblehxxin" class="checks">
+          <li data-page-node-id="mMWx6G2IetPtrFDYzQYxMl"><span data-page-node-id="QTKhny2VrLAWiAwkFHJ1fd" class="mk"><!--pnid:9U5UvT8nFn2EvlevtYO9km-->✓</span><!--pnid:zupM263AmHNedBRgvDu68E-->全年 20 大展会持续收录</li>
+          <li data-page-node-id="eTuHS5PgbfbcsfujnBu2Tg"><span data-page-node-id="9e619x8jDwtmuJDkTFMVOp" class="mk"><!--pnid:xNWwI2XcTeHdsAyP2012b8-->✓</span><!--pnid:Hz4Sa5vKV9ZU1VXs4HvSFz-->13000+ 核心展商数据</li>
+          <li data-page-node-id="IQBBcNBc3WFcxA8bvowEgd"><span data-page-node-id="TyeOWNOnKeBRk1VfFbcB20" class="mk"><!--pnid:coBN3CcYY4HFc2ejlcO11Y-->✓</span><!--pnid:xADdPcxx2IZTtkhragOFhr-->一年免费更新与资源对接</li>
+        </ul>
+      </div>
+      <div data-page-node-id="BofDMuBDerny6nbXbVMPJX" class="about-visual reveal">
+        <h4 data-page-node-id="CB79ymBru6K1M9G2DqD45V"><!--pnid:RculjHwGOnwRTFpuzpitzy-->OUR COVERAGE / 覆盖赛道</h4>
+        <div data-page-node-id="8Mc5NYjwYPFC9ou1RJQr0O" class="chips">
+          <span data-page-node-id="5ahUM8UvSSgvxfphDQmF8S" class="chip"><!--pnid:s2evC2gH7wykkBytNLgDk3-->AI 机器人</span>
+          <span data-page-node-id="1Qd0z7fbnMb87F7WlKUpX3" class="chip"><!--pnid:oMv1QbrNFRpgqv7bkT0QLH-->无人机</span>
+          <span data-page-node-id="dIrTXdCJzqI6LYSo7kcM19" class="chip"><!--pnid:QhhvvnQ78ToIMc7NM67x6t-->芯片半导体</span>
+          <span data-page-node-id="RN2q0uqBfVZnJ1AGY2grfs" class="chip"><!--pnid:ayC3xFhtapFqLyIayK5A2R-->医疗健康</span>
+          <span data-page-node-id="eQsBso11QJGkSO8G0h47JU" class="chip"><!--pnid:akpJ9GPAZag8f6Qa773YCg-->投资机构</span>
+          <span data-page-node-id="9T2D28BhwF5LQShP8d40I4" class="chip"><!--pnid:jyQjP09UJXqBXio1FQsAZe-->新能源</span>
+          <span data-page-node-id="ivZNm6P7qaDqQcuTPYTnLQ" class="chip"><!--pnid:Py5gRx4KN7deCZWtgvU3G2-->金融科技</span>
+          <span data-page-node-id="BH7E5rEe4SfyzLDo2Kqzj5" class="chip"><!--pnid:IR1rH3SuVlJ0CqalRyepgy-->工业制造</span>
+          <span data-page-node-id="pkXSZv0U4etbwcxklx2efN" class="chip"><!--pnid:HzYTeD05jYD7kOtkzJZr9S-->具身智能</span>
+          <span data-page-node-id="npay6E55zfyYCO5ub4NQfR" class="chip"><!--pnid:tqAlRPl1uYkozNIVB3EkRz-->供应链</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-Authored by evincge, at the request of Yohhan-1101
+<section data-page-node-id="bffxmuPplFa0nNsyKYaldu" class="steps">
+  <div data-page-node-id="G7WzaR8CW09uSwWMyn4sZK" class="wrap">
+    <div data-page-node-id="XJ8EVsk3YaAuiFAQR7VnRx" class="sec-head reveal">
+      <div data-page-node-id="NvIyV2wVZROvlmklrDN4bm" class="eyebrow" style="justify-content:center"><!--pnid:XnnPclzie8Obs4jgHbr2l6-->HOW IT WORKS</div>
+      <h2 data-page-node-id="RosANKsPVR8W7g8dDiqTZs"><!--pnid:qypsOZM97hk2g5Ga7BQFVa-->简单的<em data-page-node-id="eui2330qLMx4Ywq9vylpsQ"><!--pnid:5r7P3LSSPiJte1aBYA4Sb8-->使用方式</em></h2>
+      <p data-page-node-id="kv4rY9VFPQiKcathb1TcaV"><!--pnid:ytqy0sIT3dmd8f8gR4FiIE-->从领取名录到达成合作，流程清晰高效。</p>
+    </div>
+    <div data-page-node-id="jRJdo6LWkrMRqVBpyI9cdn" class="step-grid">
+      <div data-page-node-id="Ld2rQzRdyvlnvYMdp6O6kW" class="step reveal"><div data-page-node-id="cB2RgsrDKkKiUfrZlZpm4E" class="bub"><!--pnid:rOgwRxml9mXFH3SYJIq4Dz-->1</div><h3 data-page-node-id="5ZjnBLugqahC4UxYYIVVHq"><!--pnid:TOaCaoJuMLtzReM3DwtoD6-->领取名录</h3><p data-page-node-id="IgF6NgIke8sIZKWE5q7spJ"><!--pnid:iaChr1y1m7MHheYLVB7hpW-->联系我们，获取整理好的整套展商名录。</p></div>
+      <div data-page-node-id="bIkdowlsZv6TrlNHbaW4gU" class="step reveal"><div data-page-node-id="s93MhRM0kCkOCUdxPd8rFN" class="bub"><!--pnid:ZX2IKFXeEOANkjvN5pmUkv-->2</div><h3 data-page-node-id="MoI3zoLxEYlKdV6umnzS3n"><!--pnid:uJ4uR33Ks5sFn0pchhfJlW-->筛选目标</h3><p data-page-node-id="bBtR9HN3jJQqNxIljpXU4n"><!--pnid:8Qrz7WjjSMp1ObP4ktG81J-->按行业、城市、赛道快速定位你的目标客户。</p></div>
+      <div data-page-node-id="3YSXM3nQX6Vu5Zr7p0Ivur" class="step reveal"><div data-page-node-id="iVT4ZY8y3gCLpZAujpcfKa" class="bub"><!--pnid:fT9vtTIq5UgP1kiB4OoUUd-->3</div><h3 data-page-node-id="KnlvyIQf1Rn5s35Yh9gwdX"><!--pnid:Uups2EUTCPxPTB6AS4bxFU-->对接成交</h3><p data-page-node-id="hluyPDtvcWADFxcSHfKb3n"><!--pnid:DDW5vDuRhRDkWBBIUdhVFP-->直接用联系方式触达，会员更享免费资源对接。</p></div>
+    </div>
+  </div>
+</section>
+
+<section data-page-node-id="JqoHLgES7lFyyJ5IygbwGx" class="member" id="member">
+  <div data-page-node-id="hUzuVX92YClIcM9sWwAV23" class="wrap">
+    <div data-page-node-id="vjqYWTyPrfDea6jl4dX6im" class="sec-head reveal">
+      <div data-page-node-id="aiwcjkfd8zmWEFuLRvNpru" class="eyebrow" style="justify-content:center"><!--pnid:0I04PLjpYHcOkgnssnjB35-->MEMBERSHIP</div>
+      <h2 data-page-node-id="cub0hPBeWMzW9EfbzxRm69"><!--pnid:V4vDQvkeFqRhA11j6UlOu4-->加入会员，<em data-page-node-id="TykfKST05b5om0veIMWmvk"><!--pnid:Z9e6vrwuB64UJFHg6mj8kN-->免费资源对接</em></h2>
+      <p data-page-node-id="uudO7nFYLYAotFOzXAayrF"><!--pnid:d6XMt7xsOjDkws0Yf1OeXV-->一次加入，长期受益。名录、更新、对接，全部包含。</p>
+    </div>
+    <div data-page-node-id="TjrgghC22ioGiQB5CfzSPc" class="member-grid">
+      <div data-page-node-id="D3zy9j1vbphz1M1ARRQFPH" class="mcard reveal"><div data-page-node-id="ptItvUJqk4d2Hd5sMhmDol" class="mk"><!--pnid:9mjqMkrm61fUO9OYXIOtat-->✦</div><h3 data-page-node-id="4M9x1ewjbb2xEFZP6nirJv"><!--pnid:4DQ18OuUnEEvsEK6sIjPLF-->免费资源对接</h3><p data-page-node-id="vnBFZ1xnvu82lbbfJfg9V0"><!--pnid:2Xd6RL4WuQ7lw0YlF7ba7r-->会员专属资源对接服务，帮你的产品找到精准客户与合作方。</p></div>
+      <div data-page-node-id="gLGkY8C384CT7kTTWC5vnF" class="mcard reveal"><div data-page-node-id="KqQiPTd8At2hHQcfhVsV6u" class="mk"><!--pnid:DvpPDUUfBQpqyUnZ1SSOI6-->▤</div><h3 data-page-node-id="M8ntnKNwooseUTOUbetlRs"><!--pnid:rWqLbGgWDZ4ew61PKuHNXd-->全套名录形式</h3><p data-page-node-id="QfSv92bWS1vXbnbNRthUWe"><!--pnid:R5NfF04coe0ymQz55IKp20-->获得整理好的全套展商名录，字段完整、结构清晰、拿来即用。</p></div>
+      <div data-page-node-id="Q5XQ4ilkWVRSpr1BwzZ3Nn" class="mcard reveal"><div data-page-node-id="hOSKDLezo7GCLWojzXHNp8" class="mk"><!--pnid:wvUGgzlvUX0AiC8f3Sp5KW-->↻</div><h3 data-page-node-id="Vsyn7JKzZKNLMXl3YQvG5Q"><!--pnid:5gCCvp3UXLL8TqNHRcPjsW-->一年免费更新</h3><p data-page-node-id="2Twbl32PpcwfdAMSAsQWeJ"><!--pnid:IhW0XcGFP65vLKswxe7VoB-->一年内免费获取名录更新版本，持续补充最新展商与合作资源。</p></div>
+    </div>
+  </div>
+</section>
+
+<section data-page-node-id="jQUHdq6nq6euVojMF1332w" class="cta" id="contact">
+  <div data-page-node-id="2ud91a0Aw2zpSOs5wHIVQT" class="wrap">
+    <div data-page-node-id="AcAjNWskdH1GLR25ZEgjXf" class="cta-card reveal">
+      <h2 data-page-node-id="rebYJvlSHheBfPywhM7mHn"><!--pnid:eVhynBQDXOkDoqvBwVR9Vm-->整套整理好的展商名录<br data-page-node-id="Oj7t7phzmtCQMEgqCr444g"><!--pnid:Eyiw3wYQLJvSh2C6k2INLL-->欢迎找我领取</h2>
+      <p data-page-node-id="t6iFMOegh0rb43GFy0YPT9"><!--pnid:Ueeuzzx4HaY95sZnXTJ0sO-->全年20大展会、13000+核心展商数据，覆盖AI机器人、无人机、芯片、医疗、投资等全赛道。加我领取名录，享受免费资源对接。</p>
+      <div data-page-node-id="iQQyN4fVdW6er6C1E1s8fV" class="cta-contact">
+        <div data-page-node-id="rnlwwKEEkqi06kSloiIjqk"><b data-page-node-id="gSFFJLamOFACAwoq8JTloO"><!--pnid:nWkmpIt10XjmoQcrOf9MPC-->联系人</b><!--pnid:aCPhazwU0TtytRrDJC46Ey-->Yohhan 约翰</div>
+        <div data-page-node-id="uf1QRr8kKa2yKo4tLjhYUn"><b data-page-node-id="YR55aRETa1jkkuhqPkmSuH"><!--pnid:1nJDukzkTypbV1ETRROwaV-->手机</b><!--pnid:L7PT40o9WtXopNKHVE76tc-->136 5374 6146 / 152 0206 7030</div>
+      </div>
+      <div data-page-node-id="a4lEAtBOqirt654Q7ijRDh" style="position:relative; z-index:2; display:flex; gap:12px; justify-content:center; flex-wrap:wrap">
+        <a data-page-node-id="FBKOlxdq5eRj6bhlrVfTh7" class="btn btn-light" href="tel:13653746146"><!--pnid:hz3pcm7KEA4Z1732vLHQmE-->拨打 136 5374 6146 <span data-page-node-id="SVQVfZzR3sa6d7glzZk5VT" class="arr"><!--pnid:sfTtel1FaXRzvAxtquRs7o-->→</span></a>
+        <a data-page-node-id="V0LiQgDTNlslL5HF4p8kxl" class="btn btn-light" href="tel:15202067030"><!--pnid:JKAqSad1bDW8tCwNLPBgeR-->拨打 152 0206 7030 <span data-page-node-id="rQoeHlGF292XyfBeM3byv4" class="arr"><!--pnid:WI1o5YKWbLJDweqdG78Yd9-->→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer data-page-node-id="y7T325TWvp7qQAtpqbKFAv">
+  <div data-page-node-id="qetSZ5m6mj9ogLvpUw8wiw" class="wrap">
+    <div data-page-node-id="gdd2ecTlw6mrru6bPajEUu" class="foot-top">
+      <div data-page-node-id="NXaehVqIQpcvosD3t2V1Hy" class="foot-brand">
+        <a data-page-node-id="4yxPiC6bz2BP1hBWjuerM0" class="logo" href="#top"><span data-page-node-id="HtXdIjRanymgx2m9Skb6MP" class="mark"><!--pnid:e7UW6MtkbFda8sPSkY463k-->会展</span><!--pnid:iWbjYDVLXSNrTVYmH5SD9L-->会展展商名录</a>
+        <p data-page-node-id="4W7R4CGinc2p3QbiRvliOP"><!--pnid:Vlm9TJuNJTCkhycmGDaGn5-->深圳市天枢科技中介服务有限公司<br data-page-node-id="uU2MYbqqDi3rLQgsCIiGMc"><!--pnid:3gHghpoDKaNalzrpHz7Zzv-->全年20大展会优质展商名录，让每一次连接都有价值。</p>
+      </div>
+      <div data-page-node-id="OS4Y0ixPMafXvB6L3vMGQd" class="foot-col">
+        <h5 data-page-node-id="hArp8lPaqM1lNoO72gRDvF"><!--pnid:4Mly3rkkqaAVoSmoY09zZT-->名录价值</h5>
+        <a data-page-node-id="DR6skTiNKyns7maHOqWfGl" href="#pain"><!--pnid:3C2LOSa0eLK1ACiLCR8l2P-->省去整理时间</a>
+        <a data-page-node-id="TeFqwP15Em4Lbvz1iQVHT7" href="#services"><!--pnid:UoC87y38YnzvzCvKieIRdL-->完整展商信息</a>
+        <a data-page-node-id="wbfuCN2ZWKeRafmuqD8l70" href="#services"><!--pnid:xSlDIyYFT57VTU9OtWvVyi-->一年免费更新</a>
+        <a data-page-node-id="xacY9wzxKzEUGFbcK0vUDc" href="#member"><!--pnid:XoIkG5FlLsLiVGsHSFXxtb-->免费资源对接</a>
+      </div>
+      <div data-page-node-id="BTsujtNc89r5flF7lj7OiN" class="foot-col">
+        <h5 data-page-node-id="GHtULH6Fe2veWiuy88hpLT"><!--pnid:pspX5uUvVJ7cyNmKtRWfxO-->联系我们</h5>
+        <p data-page-node-id="iL859XSiza41ROkCOCtGNi"><!--pnid:t9rKEikapH93besLVoZeBb-->联系人：Yohhan 约翰</p>
+        <p data-page-node-id="qRQE3Vh3SPpRsbRWbdVWXr"><!--pnid:idwqJWslxDH0AV7IhlgIOd-->手机：136 5374 6146 / 152 0206 7030</p>
+        <p data-page-node-id="H24ta8PdHaCVv6bq7ZNc9O"><!--pnid:yjfSTGHrxpuFvZJsCJmWZI-->深圳市天枢科技中介服务有限公司</p>
+      </div>
+    </div>
+    <div data-page-node-id="NQlkXqxf6rfqzpXT7PFvgg" class="foot-bottom">
+      <span data-page-node-id="ajAYGVxlruUyq8w0if3ph3"><!--pnid:vCXY5KAMSc9VdSNInR8U7R-->© 2026 会展展商名录 · 天枢科技 保留所有权利</span>
+      <span data-page-node-id="TkJDPrkQQfJxRZOFyDwS2n"><!--pnid:irnV82vvHEelcUMUtUQGrO-->从展会现场到成交</span>
+    </div>
+  </div>
+</footer>
+
+<script data-page-node-id="ImG8rm06LZ04V7cGyxObB6" data-pnid-children="LkGp3f1E9W09mfAEqczptv">
+  var hd=document.getElementById('hd');
+  function onScroll(){hd.classList.toggle('scrolled',window.scrollY>20)}
+  window.addEventListener('scroll',onScroll);onScroll();
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el,i){
+    el.style.transitionDelay=(Math.min(i%6,5)*70)+'ms';
+    io.observe(el);
+  });
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open')})
+  });
+</script>
+</body>
+</html>
